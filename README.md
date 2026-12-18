@@ -4,11 +4,6 @@ DualAudio lets two people listen to the same Windows audio on different devices.
 
 ![DualAudio signal flow: Windows audio plays directly on the primary device while DualAudio mirrors the same mix to additional playback devices.](assets/53ef9ada-4a0d-423a-a004-7e71e3f29148.png)
 
-> [!IMPORTANT]
-> **Unsigned application — Microsoft Defender SmartScreen warning**
->
-> DualAudio is currently not digitally signed. Windows may display a Microsoft Defender SmartScreen warning ("Windows protected your PC") when you launch the downloaded application. Download only from the official GitHub Releases page and verify the published SHA-256 checksum before running it. The checksum verifies file integrity, not publisher identity.
-
 ## Download DualAudio v0.2.0 for Windows 10 and 11 (x64)
 
 | [⬇ Download DualAudio.exe][exe] | [⬇ Download portable ZIP][zip] | [⬇ SHA-256 checksums][sha] |
