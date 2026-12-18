@@ -2,7 +2,7 @@
 
 DualAudio lets two people listen to the same Windows audio on different devices. Keep your game on a headset, add a second pair of headphones, or send a copy to a display. The original app keeps playing directly to its chosen output.
 
-![DualAudio signal flow: Windows audio plays directly on the primary device while DualAudio mirrors the same mix to additional playback devices.](assets/dual-audio-overview.svg)
+![DualAudio signal flow: Windows audio plays directly on the primary device while DualAudio mirrors the same mix to additional playback devices.](assets/53ef9ada-4a0d-423a-a004-7e71e3f29148.png)
 
 > [!IMPORTANT]
 > **Unsigned application — Microsoft Defender SmartScreen warning**
